@@ -7,3 +7,4 @@
 
 ## Part 3 Deliverables
 - [UML Class Diagram (Accurate as of November 5, 2026)](https://github.com/cmput301-iceage/project/wiki/UML-Class-Diagram)
+- [Current Storyboard State](https://github.com/cmput301-iceage/project/wiki/Part-3-UI-and-Storyboard-Mockups)
