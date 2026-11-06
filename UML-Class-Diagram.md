@@ -7,11 +7,11 @@
 </p>
 
 Revisions:
-- v1.0 - Initial Upload 
+- v1.0 - Initial Upload
 - v1.1 - added missing variable "lotteryName : String" in Waitlist Class <br>
-       - changed value "CANCELLED_BY_OWNER" to "REJECTED_BY_OWNER" in UserRepository Interface <br>
-       - changed function setNotificationEnabled() to setNotificationsEnabled() in UserRepository Interface <br>
-       - changed function getUser() to getUsers() in UserRepository Interface <br>
-       - updated function updateContactInfo() "email : String" to "email : String?" in UserRepository Interface <br>
-       - updated variable "isAdmin = false" to "isAdmin : Boolean = false" in User Class <br>
-       - added missing variable "USERS_COLLECTION : String = "users"" in FirestoreUserRepository Class <br>
+  - changed value "CANCELLED_BY_OWNER" to "REJECTED_BY_OWNER" in UserRepository Interface <br>
+  - changed function setNotificationEnabled() to setNotificationsEnabled() in UserRepository Interface <br>
+  - changed function getUser() to getUsers() in UserRepository Interface <br>
+  - updated function updateContactInfo() "email : String" to "email : String?" in UserRepository Interface <br>
+  - updated variable "isAdmin = false" to "isAdmin : Boolean = false" in User Class <br>
+  - added missing variable "USERS_COLLECTION : String = "users"" in FirestoreUserRepository Class <br>
