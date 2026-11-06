@@ -6,4 +6,4 @@
 - [Product Backlog](https://github.com/cmput301-iceage/project/wiki/Product-Backlog)
 
 ## Part 3 Deliverables
-- [[UML Diagram]]
+- [[UML Class Diagram]]
