@@ -1,3 +1,5 @@
+← [[Home]]
+
 Click the image to view it in full screen
 
 <p align="center">
