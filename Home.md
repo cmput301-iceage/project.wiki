@@ -3,7 +3,7 @@
 ## Part 2 Deliverables
 - [CRC Cards](https://github.com/cmput301-iceage/project/wiki/Part-2-%E2%80%90-CRC-Cards)
 - [UI Mockups and Storyboard Sequences](https://github.com/cmput301-iceage/project/wiki/UI-Mockup)
-- [Product Backlog](https://github.com/cmput301-iceage/project/wiki/Product-Backlog)
+- [Product Backlog](https://github.com/cmput301-iceage/project/wiki/Product-Backlog-(Accurate-as-of-November-16,-2026))
 
 ## Part 3 Deliverables
 - [UML Class Diagram (Accurate as of November 5, 2026)](https://github.com/cmput301-iceage/project/wiki/UML-Class-Diagram)
