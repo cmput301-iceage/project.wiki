@@ -1,0 +1,1 @@
+![UML class diagram](https://github.com/cmput301-iceage/project/blob/main/doc/UML_Nov_29.svg?raw=true)
