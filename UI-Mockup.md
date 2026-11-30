@@ -18,3 +18,15 @@
 ## Admin
 <img width="2741" alt="cmput301 project part 2 admin ui storyboard" src="https://github.com/user-attachments/assets/b3a2708f-3654-4163-8cb8-b25805635649" />
 
+
+# Current UI Storyboards (restyled app, November 2026)
+Real screenshots of the app after the UI restyle (PR #243), taken on a Galaxy A52. An arrow starts at the control that was tapped (marked with a ring) and points to the screen it opens; dashed connectors show scrolling. The screens show sample data.
+
+## User
+<img width="3092" alt="User storyboard (restyled UI)" src="https://github.com/user-attachments/assets/8c634c08-8ba7-4f55-bd9e-b2caa8a23ef2" />
+
+## Owner
+<img width="3092" alt="Owner storyboard (restyled UI)" src="https://github.com/user-attachments/assets/0b59eefa-1f79-47db-a98f-94a11101fd4e" />
+
+## Admin
+<img width="3092" alt="Admin storyboard (restyled UI)" src="https://github.com/user-attachments/assets/e91749e8-fcab-45b9-9c7e-7f4e7ae67dbe" />
