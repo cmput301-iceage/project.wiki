@@ -11,3 +11,4 @@
 
 ## Part 4 Deliverables
 - [Final UML Class Diagram](https://github.com/cmput301-iceage/project/wiki/Final-UML-Class-Diagram)
+- [Sprint Planning Record](https://github.com/user-attachments/files/35645893/sprint_planning_record.md)
